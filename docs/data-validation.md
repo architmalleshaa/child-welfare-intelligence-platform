@@ -1,0 +1,17 @@
+# Illinois permanency data validation
+
+The inputs are the saved Illinois Age Group table and a 28-row copy cleaned independently in Numbers. Both came from the July 5, 2026 extract. The analytic years are FY2018–2024. The source marks FY2025 incomplete. [Source indicator and methodology](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu)
+
+| Check | Result |
+| --- | --- |
+| Age-group rows | 28 of 28 expected fiscal year and age group pairs appear exactly once. |
+| Manual reference | Both counts and the published rate match the Numbers CSV for all 28 pairs. |
+| Statewide yearly totals | The four age groups add to the published `ALL CHILDREN` entrant count and permanency count in all seven years. |
+| Published percentages | All 35 age-group and yearly rates match at one decimal place when recalculated from the two counts. |
+| Reproducibility | Both output files were identical across repeated runs. |
+
+`ALL CHILDREN` is a yearly total. The cleanup writes it to a separate table so it can be used to check the age-group counts. Percentages represent children reaching permanency within 12 months divided by children entering care. The published percentages in the output have one decimal place.
+
+For example, the four FY2023 age groups sum to **5,619** children entering care and **960** reaching permanency within 12 months. Those counts match the published total, and the calculated rate rounds to **17.1%**. [Cleaned yearly totals](../data/processed/illinois_yearly_totals.csv)
+
+The cleanup script always checks the counts and rates against the original table. To repeat the independent review with your own copy of the manually cleaned CSV, run `python3 scripts/clean_illinois_age_csv.py --reference path/to/manual-copy.csv`.

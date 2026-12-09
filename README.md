@@ -22,6 +22,21 @@ The script skips the two heading rows and displays the first data row. The count
 
 The five cells are the Illinois fiscal year, age group, number entering care, number reaching permanency within 12 months, and published rate.
 
+## Clean and verify the CSV
+
+Run the cleanup with Python 3.9 or later. It uses the built-in CSV tools.
+
+```bash
+python3 scripts/clean_illinois_age_csv.py
+```
+
+The script carries fiscal years across blank cells, selects the four age groups for FY2018–2024, and converts the two counts to whole numbers. It checks the published rates and both counts against the source totals before writing the results. [Validation results](docs/data-validation.md)
+
+| Dataset | Rows | What one row represents |
+| --- | ---: | --- |
+| [Age groups](data/processed/illinois_age_groups.csv) | 28 | One age group in one Illinois fiscal year. |
+| [Yearly totals](data/processed/illinois_yearly_totals.csv) | 7 | The published statewide total for one Illinois fiscal year. |
+
 ## Project requirements
 
 [Business requirements](business-requirements.md) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
