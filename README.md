@@ -73,6 +73,18 @@ WHERE fiscal_year = 2023;
 
 The expected counts are 28 age-group rows and seven statewide yearly totals. The rate calculated from the FY2023 statewide counts is 17.1%.
 
+## Find the lowest permanency rates by year
+
+Run the SQLite loader above before running this query from the repository folder.
+
+```bash
+sqlite3 -readonly -header -column build/illinois_permanency.sqlite3 < sql/lowest_permanency_age_groups.sql
+```
+
+The query divides the number reaching permanency within 12 months by the number entering care. It compares the four age groups within each fiscal year and keeps every group tied for the lowest rate. It ranks using the calculated rates before rounding and shows the rates to one decimal place. Each result includes both source counts and the number of years in which that group had the lowest rate. [Ranking SQL](sql/lowest_permanency_age_groups.sql)
+
+In this extract, ages **0 to 2** had the lowest rate in five years (FY2018–2020, FY2022, and FY2024). Ages **12 to 17** had the lowest rate in two years (FY2021 and FY2023).
+
 ## Project requirements
 
 [Business requirements](business-requirements.md) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
