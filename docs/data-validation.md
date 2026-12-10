@@ -15,3 +15,15 @@ The inputs are the saved Illinois Age Group table and a 28-row copy cleaned inde
 For example, the four FY2023 age groups sum to **5,619** children entering care and **960** reaching permanency within 12 months. Those counts match the published total, and the calculated rate rounds to **17.1%**. [Cleaned yearly totals](../data/processed/illinois_yearly_totals.csv)
 
 The cleanup script always checks the counts and rates against the original table. To repeat the independent review with your own copy of the manually cleaned CSV, run `python3 scripts/clean_illinois_age_csv.py --reference path/to/manual-copy.csv`.
+
+## Power BI export check
+
+| Check | Result |
+| --- | --- |
+| File structure | One header and 28 unique fiscal-year and age-group rows. |
+| Source counts | Both count fields match the dated Illinois CSV for all 28 rows. |
+| Rates | All 28 rates recalculate from the source counts and match the published percentages to one decimal place. |
+| Example | FY2023, ages 0 to 2, has 345 of 2,247 reaching permanency within 12 months. The export stores the rate as `0.154`, which displays as 15.4%. |
+| Repeat run | A fresh SQLite export reproduces the same file. |
+
+[Power BI input CSV](../data/processed/illinois_age_group_rates.csv) · [Export SQL](../sql/export_age_group_permanency_rates.sql)

@@ -85,6 +85,18 @@ The query divides the number reaching permanency within 12 months by the number 
 
 In this extract, ages **0 to 2** had the lowest rate in five years (FY2018–2020, FY2022, and FY2024). Ages **12 to 17** had the lowest rate in two years (FY2021 and FY2023).
 
+## Export verified rates for Power BI
+
+Run the SQLite loader before exporting. From the repository folder, run this command to regenerate the CSV.
+
+```bash
+sqlite3 -batch -bail -readonly -header -csv build/illinois_permanency.sqlite3 < sql/export_age_group_permanency_rates.sql > data/processed/illinois_age_group_rates.csv
+```
+
+The export contains one row per Illinois fiscal year and age group, with the two source counts and the calculated rate. The rate is stored as a decimal, so a value of `0.154` displays as **15.4%** when formatted as a percentage with one decimal place. [Power BI input CSV](data/processed/illinois_age_group_rates.csv) · [Export SQL](sql/export_age_group_permanency_rates.sql)
+
+All 28 age-group rows reconcile to the original Illinois CSV on the two counts and the published rate at one decimal place. For FY2023 ages 0 to 2, the export preserves **2,247** entering care and **345** reaching permanency within 12 months. [Validation results](docs/data-validation.md)
+
 ## Project requirements
 
 [Business requirements](business-requirements.md) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
