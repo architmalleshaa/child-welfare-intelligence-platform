@@ -37,6 +37,42 @@ The script carries fiscal years across blank cells, selects the four age groups 
 | [Age groups](data/processed/illinois_age_groups.csv) | 28 | One age group in one Illinois fiscal year. |
 | [Yearly totals](data/processed/illinois_yearly_totals.csv) | 7 | The published statewide total for one Illinois fiscal year. |
 
+## Load the verified data into SQLite
+
+Run the loader from the repository folder. Python's built-in SQLite tools create the database at `build/illinois_permanency.sqlite3`. Keeping both tables in one local file suits this historical snapshot.
+
+```bash
+python3 scripts/load_illinois_sqlite.py
+```
+
+| Table | Primary key |
+| --- | --- |
+| `illinois_age_groups` | `fiscal_year` and `age_group` together |
+| `illinois_yearly_totals` | `fiscal_year` |
+
+The loader refreshes both tables in one transaction. If a load fails, SQLite can roll back the refresh. You can run it again with the same CSVs and get the same rows.
+
+Open the database and check the row counts and the FY2023 statewide rate.
+
+```bash
+sqlite3 -readonly build/illinois_permanency.sqlite3
+```
+
+```sql
+SELECT COUNT(*) FROM illinois_age_groups;
+SELECT COUNT(*) FROM illinois_yearly_totals;
+
+SELECT fiscal_year,
+       children_entering_care,
+       children_reaching_permanency,
+       ROUND(100.0 * children_reaching_permanency / children_entering_care, 1)
+           AS calculated_rate_pct
+FROM illinois_yearly_totals
+WHERE fiscal_year = 2023;
+```
+
+The expected counts are 28 age-group rows and seven statewide yearly totals. The rate calculated from the FY2023 statewide counts is 17.1%.
+
 ## Project requirements
 
 [Business requirements](business-requirements.md) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
