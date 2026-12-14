@@ -97,6 +97,10 @@ The export contains one row per Illinois fiscal year and age group, with the two
 
 All 28 age-group rows reconcile to the original Illinois CSV on the two counts and the published rate at one decimal place. For FY2023 ages 0 to 2, the export preserves **2,247** entering care and **345** reaching permanency within 12 months. [Validation results](docs/data-validation.md)
 
+## Reconcile the SQL export in Excel
+
+Open the workbook to see how the original Illinois table and the SQL export were matched by fiscal year and age group. Excel independently recalculated the rate from the published counts. All 28 age-group rows matched on both counts and the rate to one decimal place. [Excel workbook](excel/illinois_permanency_reconciliation.xlsx) · [Excel validation results](docs/data-validation.md#excel-reconciliation)
+
 ## Project requirements
 
 [Business requirements](business-requirements.md) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)

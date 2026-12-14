@@ -27,3 +27,13 @@ The cleanup script always checks the counts and rates against the original table
 | Repeat run | A fresh SQLite export reproduces the same file. |
 
 [Power BI input CSV](../data/processed/illinois_age_group_rates.csv) · [Export SQL](../sql/export_age_group_permanency_rates.sql)
+
+## Excel reconciliation
+
+The workbook matches the original Illinois table to the SQLite export by fiscal year and age group. A helper column on **Illinois Source** fills in fiscal years that appear only once per group of rows. The comparison covers the four age groups in FY2018–FY2024 and excludes the statewide totals and incomplete FY2025 rows.
+
+Each of the 28 export rows matched exactly one source row. Both counts agreed across the two inputs. Excel divided the published permanency count by the published entrant count and checked the result against both published and SQL rates to one decimal place. All 28 rows passed.
+
+To trace one result, open **Rate Checks** at row 26. For FY2023 ages 0 to 2, the source counts are **2,247** in **Illinois Source** cell C28 and **345** in D28. The recalculated rate is **15.4%**.
+
+[Download the Excel workbook](../excel/illinois_permanency_reconciliation.xlsx)
