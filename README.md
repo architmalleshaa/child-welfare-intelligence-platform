@@ -2,6 +2,12 @@
 
 Which age groups had the lowest rates of reaching permanency within 12 months of entering Illinois foster care, and did the pattern repeat across state fiscal years 2018–2024?
 
+## Power BI report
+
+![Power BI line chart showing 12-month permanency rates for four Illinois foster care age groups across FY2018–FY2024](power-bi/illinois-permanency-preview.png)
+
+The saved report was checked against the verified CSV for all 28 fiscal year and age group pairs. The viewing guide shows how to trace a chart point back to the two counts behind it. [Viewing guide](power-bi/viewing-guide.md)
+
 ## Source data
 
 The repository includes the saved July 5, 2026 extract of the Illinois Age Group table for *Permanency in 12 Months for Children Entering Substitute Care*, published by the University of Illinois Children and Family Research Center. It contains statewide counts from the Illinois Department of Children and Family Services Enterprise Data Warehouse. The source marks FY2025 as incomplete. The live table may display a newer extract. [Published indicator and methodology](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu) · [Saved source CSV](data/raw/ind3g_age_.csv)
