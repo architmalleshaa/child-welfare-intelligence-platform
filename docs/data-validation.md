@@ -10,7 +10,7 @@ The inputs are the saved Illinois Age Group table and a 28-row copy cleaned inde
 | Published percentages | All 35 age-group and yearly rates match at one decimal place when recalculated from the two counts. |
 | Reproducibility | Both output files were identical across repeated runs. |
 
-`ALL CHILDREN` is a yearly total. The cleanup writes it to a separate table so it can be used to check the age-group counts. Percentages represent children reaching permanency within 12 months divided by children entering care. The published percentages in the output have one decimal place.
+`ALL CHILDREN` is the published yearly total for children with a valid value in the age-group breakdown. The cleanup writes it to a separate table so it can be used to check the four age groups. Percentages represent children reaching permanency within 12 months divided by children entering care. The published percentages in the output have one decimal place. [Illinois indicator notes](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu)
 
 For example, the four FY2023 age groups sum to **5,619** children entering care and **960** reaching permanency within 12 months. Those counts match the published total, and the calculated rate rounds to **17.1%**. [Cleaned yearly totals](../data/processed/illinois_yearly_totals.csv)
 
@@ -37,3 +37,9 @@ Each of the 28 export rows matched exactly one source row. Both counts agreed ac
 To trace one result, open **Rate Checks** at row 26. For FY2023 ages 0 to 2, the source counts are **2,247** in **Illinois Source** cell C28 and **345** in D28. The recalculated rate is **15.4%**.
 
 [Download the Excel workbook](../excel/illinois_permanency_reconciliation.xlsx)
+
+## Saved Power BI report check
+
+In the saved chart, **More options (…) → Show as a table** exposed the 28 fiscal year and age group pairs. All 28 entrant counts, 28 permanency counts, and 28 rates matched the verified SQL export. The report displays rates to one decimal place.
+
+The FY2023 hover details for ages 0 to 2 showed 2,247 entering care, 345 reaching permanency, and 15.4%. Power BI can clip the bottom line of the hover panel at some browser zoom levels. The table shows the complete set. [Report preview](../power-bi/illinois-permanency-preview.png) · [Viewing guide](../power-bi/viewing-guide.md)

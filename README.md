@@ -10,7 +10,7 @@ The saved report was checked against the verified CSV for all 28 fiscal year and
 
 ## Source data
 
-The repository includes the saved July 5, 2026 extract of the Illinois Age Group table for *Permanency in 12 Months for Children Entering Substitute Care*, published by the University of Illinois Children and Family Research Center. It contains statewide counts from the Illinois Department of Children and Family Services Enterprise Data Warehouse. The source marks FY2025 as incomplete. The live table may display a newer extract. [Published indicator and methodology](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu) · [Saved source CSV](data/raw/ind3g_age_.csv)
+The repository includes the saved July 5, 2026 extract of the Illinois Age Group table for *Permanency in 12 Months for Children Entering Substitute Care*, published by the University of Illinois Children and Family Research Center. It contains statewide counts from the Illinois Department of Children and Family Services Enterprise Data Warehouse. The saved extract marks FY2025 as incomplete. The live table may show revised values. Use the saved CSV to reproduce this report. [Published indicator and methodology](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu) · [Saved source CSV](data/raw/ind3g_age_.csv)
 
 ## Check the source CSV
 
@@ -41,11 +41,11 @@ The script carries fiscal years across blank cells, selects the four age groups 
 | Dataset | Rows | What one row represents |
 | --- | ---: | --- |
 | [Age groups](data/processed/illinois_age_groups.csv) | 28 | One age group in one Illinois fiscal year. |
-| [Yearly totals](data/processed/illinois_yearly_totals.csv) | 7 | The published statewide total for one Illinois fiscal year. |
+| [Yearly totals](data/processed/illinois_yearly_totals.csv) | 7 | The published statewide total for children with a valid age-group value in one Illinois fiscal year. |
 
 ## Load the verified data into SQLite
 
-Run the loader from the repository folder. Python's built-in SQLite tools create the database at `build/illinois_permanency.sqlite3`. Keeping both tables in one local file suits this historical snapshot.
+Run the loader from the repository folder. Python's built-in SQLite tools create the database at `build/illinois_permanency.sqlite3`. Keeping both tables in one local file suits this historical snapshot. [Database choice and reporting flow](docs/data-design.md)
 
 ```bash
 python3 scripts/load_illinois_sqlite.py
@@ -58,7 +58,7 @@ python3 scripts/load_illinois_sqlite.py
 
 The loader refreshes both tables in one transaction. If a load fails, SQLite can roll back the refresh. You can run it again with the same CSVs and get the same rows.
 
-Open the database and check the row counts and the FY2023 statewide rate.
+Open the database and check the row counts and the rate for the FY2023 total in the published age-group table.
 
 ```bash
 sqlite3 -readonly build/illinois_permanency.sqlite3
@@ -77,7 +77,7 @@ FROM illinois_yearly_totals
 WHERE fiscal_year = 2023;
 ```
 
-The expected counts are 28 age-group rows and seven statewide yearly totals. The rate calculated from the FY2023 statewide counts is 17.1%.
+The expected counts are 28 age-group rows and seven statewide yearly totals. The FY2023 total in the published age-group table gives a rate of 17.1%.
 
 ## Find the lowest permanency rates by year
 
@@ -109,4 +109,4 @@ Open the workbook to see how the original Illinois table and the SQL export were
 
 ## Project requirements
 
-[Business requirements](business-requirements.md) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
+[Business requirements](business-requirements.md) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md) · [Data design](docs/data-design.md)

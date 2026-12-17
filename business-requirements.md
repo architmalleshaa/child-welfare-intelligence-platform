@@ -14,16 +14,30 @@ During early discovery, I spoke informally with a child and adolescent psychiatr
 
 The consultation guided the research and scope. Public Illinois sources provide the workflow evidence, measure definition, and counts. [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
 
-## Compare 12-month permanency rates by age
+## Report scope
 
-The report must let the program manager compare 12-month permanency rates for children entering Illinois foster care in **Illinois state fiscal years 2018 through 2024**. Illinois uses July 1 through June 30 as its reporting year. The University of Illinois Children and Family Research Center marks FY2025 as incomplete in the July 5, 2026 extract. [Illinois permanency table and notes](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g)
+The report must show how the four published age groups (0–2, 3–5, 6–11, and 12–17) compare in **Illinois state fiscal years 2018 through 2024**. Each fiscal year runs from July 1 through June 30 and refers to when children entered care. A qualifying exit can occur in the next fiscal year if it falls within 12 months of entry. [Illinois permanency indicator notes](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu)
 
-For each year, show one row for each age group in the Illinois table (0–2, 3–5, 6–11, and 12–17). Each row must show how many eligible children entered care, how many of those children reached permanency within 12 months of entry, and the percentage.
+Both counts come from the Illinois Age Group table published by the University of Illinois Children and Family Research Center (CFRC) using DCFS data. The project uses the saved July 5, 2026 snapshot, which marks FY2025 incomplete. Use the saved CSV for reproducible checks because the live table may show different values. Federal results provide background in the research brief. [Saved Illinois Age Group CSV](data/raw/ind3g_age_.csv) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
 
-## Acceptance check
+Each row represents the published totals for one fiscal year and one age group. CFRC’s `ALL CHILDREN` total on the Age Group tab covers children with a valid age value. The cleanup uses those seven yearly totals to validate the age-group counts. The chart and ranking use the four age groups. [CFRC notes on totals](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu) · [Validation notes](docs/data-validation.md)
 
-The report must have **28 age-group rows**, four for each of the seven years. Compare both counts on each row with the same saved, dated copy of the Illinois age-group table. Divide the number who reached permanency by the number who entered care, then multiply by 100. The displayed percentage must match both that calculation and the published rate to one decimal place.
+## Define 12-month permanency
 
-## Example
+| Measure | Definition |
+| --- | --- |
+| Entrants (denominator) | The number of eligible children who entered substitute care in that fiscal year and age group. CFRC excludes youth who enter at age 18 or older and periods of DCFS legal custody lasting seven days or fewer. |
+| Permanency exits (numerator) | The number of children in that entry group who left substitute care through reunification, adoption, or guardianship within 12 months of entry. A child who turns 18 in care and exits to permanency at age 18 is excluded from this count. |
+| 12-month permanency rate | The permanency exit count divided by the entrant count, displayed as a percentage to one decimal place. |
 
-For children ages 0–2 who entered care in Illinois state fiscal year 2023, 345 of 2,247 reached permanency within 12 months. The report would display 15.4%, rounded to one decimal place, alongside those two counts.
+CFRC measures time in care using the period the child is in DCFS legal custody during an open child placement case. [Illinois indicator notes](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu)
+
+For each fiscal year, rank the four age groups by the rate calculated from the two counts before rounding. Keep every group tied for the lowest rate. Recurring low rates help the program manager prioritize age groups for review. Explaining those differences requires additional evidence. [Ranking SQL](sql/lowest_permanency_age_groups.sql)
+
+## Acceptance checks
+
+1. Open **Illinois Foster Care Permanency by Age**. Hover over a year to see the rate and both counts for the age groups. Select **More options (…) → Show as a table** to view the full set of values. [Power BI viewing guide](power-bi/viewing-guide.md)
+2. Check that the report contains **28 unique fiscal year and age group pairs**, four per year for FY2018–FY2024. Match both counts for every pair to the verified export and the saved Illinois table. [Checked CSV](data/processed/illinois_age_group_rates.csv) · [Excel reconciliation](excel/illinois_permanency_reconciliation.xlsx)
+3. Divide permanency exits by entrants. For all 28 pairs, confirm that the report, the calculated rate, and the published rate agree to one decimal place as percentages. [Saved report check](docs/data-validation.md#saved-power-bi-report-check)
+
+For FY2023 ages 0–2, the report must show **2,247 entrants**, **345 permanency exits**, and **15.4%**. Use row 26 on Excel’s **Rate Checks** sheet to trace both counts and the percentage. [FY2023 validation example](docs/data-validation.md#excel-reconciliation)
