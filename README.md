@@ -8,6 +8,10 @@ Which age groups had the lowest rates of reaching permanency within 12 months of
 
 The saved report was checked against the verified CSV for all 28 fiscal year and age group pairs. The viewing guide shows how to trace a chart point back to the two counts behind it. [Viewing guide](power-bi/viewing-guide.md)
 
+## Recruiter presentation
+
+The [three-slide presentation](presentation/index.html) connects the business question, the age-group trend, and a manager's next review. Download or clone the repository to open it in a browser, and use the [presentation viewing guide](presentation/viewing-guide.md) for a two-minute walkthrough. The presentation chart uses the same verified rates as the Power BI report. [Presentation source and message](presentation/story.md)
+
 ## Source data
 
 The repository includes the saved July 5, 2026 extract of the Illinois Age Group table for *Permanency in 12 Months for Children Entering Substitute Care*, published by the University of Illinois Children and Family Research Center. It contains statewide counts from the Illinois Department of Children and Family Services Enterprise Data Warehouse. The saved extract marks FY2025 as incomplete. The live table may show revised values. Use the saved CSV to reproduce this report. [Published indicator and methodology](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu) · [Saved source CSV](data/raw/ind3g_age_.csv)
