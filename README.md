@@ -2,15 +2,21 @@
 
 Which age groups had the lowest rates of reaching permanency within 12 months of entering Illinois foster care, and did the pattern repeat across state fiscal years 2018–2024?
 
+This independent portfolio analysis uses published Illinois counts to help a permanency program manager choose age groups for closer review.
+
+## Start with the presentation
+
+Open the [three-slide PDF](presentation/illinois-permanency-brief.pdf) for the business question, chart, and suggested review. The [interactive slides](presentation/index.html) are available after downloading the repository. [Two-minute viewing guide](presentation/viewing-guide.md)
+
+The chart shows ages **0 to 2** had the lowest rate in five of seven years. Trace one point with **FY2023 ages 0 to 2**: 345 of 2,247 entrants reached permanency within 12 months, and **345 ÷ 2,247 = 15.4%** after rounding. [Original Illinois CSV](data/raw/ind3g_age_.csv) · [Verified SQL export](data/processed/illinois_age_group_rates.csv) · [Excel reconciliation](excel/illinois_permanency_reconciliation.xlsx)
+
+These age-group counts show where outcomes differed. Understanding why requires case-level evidence about planning, services, and court timelines. [Business requirements](business-requirements.md) · [Presentation story](presentation/story.md)
+
 ## Power BI report
 
 ![Power BI line chart showing 12-month permanency rates for four Illinois foster care age groups across FY2018–FY2024](power-bi/illinois-permanency-preview.png)
 
 The saved report was checked against the verified CSV for all 28 fiscal year and age group pairs. The viewing guide shows how to trace a chart point back to the two counts behind it. [Viewing guide](power-bi/viewing-guide.md)
-
-## Recruiter presentation
-
-The [three-slide presentation](presentation/index.html) connects the business question, the age-group trend, and a manager's next review. Download or clone the repository to open it in a browser, and use the [presentation viewing guide](presentation/viewing-guide.md) for a two-minute walkthrough. The presentation chart uses the same verified rates as the Power BI report. [Presentation source and message](presentation/story.md)
 
 ## Source data
 

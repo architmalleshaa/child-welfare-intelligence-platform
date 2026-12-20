@@ -40,6 +40,28 @@
     nav button:hover, nav button:focus-visible { background: #e3f1f6; }
     nav button:disabled { opacity: .4; cursor: default; }
     nav span { min-width: 70px; text-align: center; }
+    @media (max-height: 800px) and (min-width: 901px) {
+      .slide { width: min(100%, 1280px, calc(177.778vh - 164px)); padding: 34px 48px; }
+      .eyebrow { font-size: 14px; margin-bottom: 18px; }
+      h1 { font-size: 48px; margin-bottom: 18px; }
+      .intro { font-size: 23px; max-width: 780px; }
+      .opening-bottom { left: 48px; right: 48px; bottom: 35px; grid-template-columns: 200px 1fr; gap: 26px; padding-top: 16px; }
+      .metric { font-size: 92px; }
+      .metric-caption { font-size: 21px; }
+      .small { font-size: 14px; }
+      .chart-slide { padding: 28px 38px 22px; }
+      .chart-slide h2 { font-size: 29px; }
+      .chart-layout { grid-template-columns: minmax(0, 1fr) 210px; gap: 14px; }
+      .trace { margin-top: 22px; padding-top: 12px; }
+      .trace h3 { font-size: 20px; }
+      .trace .value { font-size: 42px; }
+      .trace p { font-size: 17px; }
+      .slide-source { left: 38px; right: 38px; font-size: 11px; }
+      .decision-grid { margin-top: 40px; gap: 38px; }
+      .decision-grid h3 { font-size: 24px; }
+      .decision-grid p { font-size: 20px; }
+      .endnote { left: 48px; right: 48px; bottom: 34px; font-size: 18px; padding-top: 16px; }
+    }
     @media (max-width: 900px) {
       main { display: block; padding: 0 0 65px; }
       .slide { width: 100%; aspect-ratio: auto; min-height: calc(100vh - 65px); padding: 32px 25px 80px; }

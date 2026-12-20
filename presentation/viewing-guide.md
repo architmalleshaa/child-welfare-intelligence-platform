@@ -1,5 +1,7 @@
 # Recruiter presentation viewing guide
 
+Open the [three-slide PDF](illinois-permanency-brief.pdf) for a presentation you can download or share directly from GitHub. Its chart shows the same 28 verified rates as the Power BI report.
+
 Open [the three-slide presentation](index.html) from a downloaded or cloned copy of this repository. Keep [the chart](chart.svg) in the same folder. It shows the same verified rates as the [Power BI report preview](../power-bi/illinois-permanency-preview.png) at a size suitable for a presentation. Use the on-screen buttons or the left and right arrow keys to move between slides. A browser's Print command can save the slides as a landscape PDF.
 
 The presentation takes about two minutes to deliver. Use the slides as prompts, and explain the calculations in your own words.
