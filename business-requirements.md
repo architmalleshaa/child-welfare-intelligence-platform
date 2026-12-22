@@ -1,6 +1,6 @@
 # Illinois Foster Care Permanency Business Requirements
 
-This draft defines the first reporting requirement for the Child Welfare Intelligence Platform, an independent portfolio project. The intended reader is an Illinois Department of Children and Family Services (DCFS) permanency program manager deciding which age groups’ outcomes to review more closely.
+An Illinois Department of Children and Family Services (DCFS) permanency program manager needs to identify age groups with repeatedly low rates of permanency within 12 months. This independent analysis supports that review using public data.
 
 ## Stakeholder discovery
 
@@ -12,13 +12,13 @@ During early discovery, I spoke informally with a child and adolescent psychiatr
 | Start with a documented problem that is specific to the state. | Illinois reports helped narrow the scope to one program decision. The report compares timely permanency rates to help a program manager identify age groups for closer review. |
 | Placement options and service needs vary by state and age. | The report compares the four published age groups within Illinois across seven complete state fiscal years. The rates show where differences recur. Investigating the reasons would require additional evidence about placements, services, and case circumstances. |
 
-The consultation guided the research and scope. Public Illinois sources provide the workflow evidence, measure definition, and counts. [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
+The consultation guided the research and scope. Public Illinois sources provide the workflow evidence, measure definition, and counts. [Illinois research brief](illinois-research-brief.md)
 
 ## Report scope
 
 The report must show how the four published age groups (0–2, 3–5, 6–11, and 12–17) compare in **Illinois state fiscal years 2018 through 2024**. Each fiscal year runs from July 1 through June 30 and refers to when children entered care. A qualifying exit can occur in the next fiscal year if it falls within 12 months of entry. [Illinois permanency indicator notes](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu)
 
-Both counts come from the Illinois Age Group table published by the University of Illinois Children and Family Research Center (CFRC) using DCFS data. The project uses the saved July 5, 2026 snapshot, which marks FY2025 incomplete. Use the saved CSV for reproducible checks because the live table may show different values. Federal results provide background in the research brief. [Saved Illinois Age Group CSV](data/raw/ind3g_age_.csv) · [Illinois research brief](day-1-stage-1-illinois-research-brief.md)
+Both counts come from the Illinois Age Group table published by the University of Illinois Children and Family Research Center (CFRC) using DCFS data. The project uses the saved July 5, 2026 snapshot, which marks FY2025 incomplete. Use the saved CSV for reproducible checks because the live table may show different values. Federal results provide background in the research brief. [Saved Illinois Age Group CSV](data/raw/ind3g_age_.csv) · [Illinois research brief](illinois-research-brief.md)
 
 Each row represents the published totals for one fiscal year and one age group. CFRC’s `ALL CHILDREN` total on the Age Group tab covers children with a valid age value. The cleanup uses those seven yearly totals to validate the age-group counts. The chart and ranking use the four age groups. [CFRC notes on totals](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu) · [Validation notes](docs/data-validation.md)
 

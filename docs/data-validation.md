@@ -1,6 +1,6 @@
 # Illinois permanency data validation
 
-The inputs are the saved Illinois Age Group table and a 28-row copy cleaned independently in Numbers. Both came from the July 5, 2026 extract. The analytic years are FY2018–2024. The source marks FY2025 incomplete. [Source indicator and methodology](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu)
+The pipeline uses the saved July 5, 2026 Illinois Age Group table. An initial cross-check used a separate 28-row copy prepared in Numbers. That working copy is optional and is outside the repository. The analytic years are FY2018–2024. The source marks FY2025 incomplete. [Source indicator and methodology](https://cfrc.illinois.edu/data-center-tables.php?met=ind3g#age_menu)
 
 | Check | Result |
 | --- | --- |
@@ -14,7 +14,7 @@ The inputs are the saved Illinois Age Group table and a 28-row copy cleaned inde
 
 For example, the four FY2023 age groups sum to **5,619** children entering care and **960** reaching permanency within 12 months. Those counts match the published total, and the calculated rate rounds to **17.1%**. [Cleaned yearly totals](../data/processed/illinois_yearly_totals.csv)
 
-The cleanup script always checks the counts and rates against the original table. To repeat the independent review with your own copy of the manually cleaned CSV, run `python3 scripts/clean_illinois_age_csv.py --reference path/to/manual-copy.csv`.
+The standard run verifies all 35 published rates and compares both annual count totals. To repeat the independent review with your own copy of the manually cleaned CSV, run `python3 scripts/clean_illinois_age_csv.py --reference path/to/manual-copy.csv`.
 
 ## Power BI export check
 

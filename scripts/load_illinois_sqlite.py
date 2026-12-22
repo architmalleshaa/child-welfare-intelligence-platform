@@ -19,7 +19,7 @@ from clean_illinois_age_csv import (
 DEFAULT_DATABASE = PROJECT_ROOT / "build" / "illinois_permanency.sqlite3"
 INTEGER_FIELDS = {"fiscal_year", "children_entering_care", "children_reaching_permanency"}
 
-# A primary key is the column or combination of columns that identifies a row.
+# Keep yearly totals separate so they cannot be included in age-group rankings.
 AGE_GROUP_TABLE = """
 CREATE TABLE IF NOT EXISTS illinois_age_groups (
     fiscal_year INTEGER NOT NULL,
@@ -42,7 +42,6 @@ CREATE TABLE IF NOT EXISTS illinois_yearly_totals (
 )
 """
 
-# Each question mark is a slot that SQLite fills with one value from the CSV.
 INSERT_AGE_GROUP = """
 INSERT INTO illinois_age_groups (
     fiscal_year, age_group, children_entering_care,

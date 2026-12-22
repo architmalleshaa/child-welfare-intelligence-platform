@@ -1,11 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" role="img" aria-label="Illinois 12-month permanency rates by age, FY2018 through FY2024">
 <rect width="1100" height="480" fill="#fff"/>
 <path d="M 66 413.0 H 1060" stroke="#dbe3e7" stroke-width="1"/>
-<text x="51" y="419.0" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">10%</text>
-<path d="M 66 302.0 H 1060" stroke="#dbe3e7" stroke-width="1"/>
-<text x="51" y="308.0" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">15%</text>
-<path d="M 66 191.0 H 1060" stroke="#dbe3e7" stroke-width="1"/>
-<text x="51" y="197.0" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">20%</text>
+<text x="51" y="419.0" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">0%</text>
+<path d="M 66 346.4 H 1060" stroke="#dbe3e7" stroke-width="1"/>
+<text x="51" y="352.4" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">5%</text>
+<path d="M 66 279.8 H 1060" stroke="#dbe3e7" stroke-width="1"/>
+<text x="51" y="285.8" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">10%</text>
+<path d="M 66 213.2 H 1060" stroke="#dbe3e7" stroke-width="1"/>
+<text x="51" y="219.2" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">15%</text>
+<path d="M 66 146.6 H 1060" stroke="#dbe3e7" stroke-width="1"/>
+<text x="51" y="152.6" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">20%</text>
 <path d="M 66 80.0 H 1060" stroke="#dbe3e7" stroke-width="1"/>
 <text x="51" y="86.0" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#405965">25%</text>
 <text x="66.0" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#405965">2018</text>
@@ -17,42 +21,42 @@
 <text x="1060.0" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#405965">2024</text>
 <circle cx="73" cy="34" r="7" fill="#1684df"/>
 <text x="90" y="40" font-family="Arial, sans-serif" font-size="20" fill="#22343d">Ages 0–2</text>
-<path d="M 66.0 345.7 L 231.7 359.3 L 397.3 364.3 L 563.0 266.7 L 728.7 336.1 L 894.3 294.1 L 1060.0 314.9" fill="none" stroke="#1684df" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="66.0" cy="345.7" r="6" fill="#1684df"/>
-<circle cx="231.7" cy="359.3" r="6" fill="#1684df"/>
-<circle cx="397.3" cy="364.3" r="6" fill="#1684df"/>
-<circle cx="563.0" cy="266.7" r="6" fill="#1684df"/>
-<circle cx="728.7" cy="336.1" r="6" fill="#1684df"/>
-<circle cx="894.3" cy="294.1" r="6" fill="#1684df"/>
-<circle cx="1060.0" cy="314.9" r="6" fill="#1684df"/>
+<path d="M 66.0 239.4 L 231.7 247.6 L 397.3 250.6 L 563.0 192.0 L 728.7 233.7 L 894.3 208.5 L 1060.0 220.9" fill="none" stroke="#1684df" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="66.0" cy="239.4" r="6" fill="#1684df"/>
+<circle cx="231.7" cy="247.6" r="6" fill="#1684df"/>
+<circle cx="397.3" cy="250.6" r="6" fill="#1684df"/>
+<circle cx="563.0" cy="192.0" r="6" fill="#1684df"/>
+<circle cx="728.7" cy="233.7" r="6" fill="#1684df"/>
+<circle cx="894.3" cy="208.5" r="6" fill="#1684df"/>
+<circle cx="1060.0" cy="220.9" r="6" fill="#1684df"/>
 <circle cx="293" cy="34" r="7" fill="#1d32aa"/>
 <text x="310" y="40" font-family="Arial, sans-serif" font-size="20" fill="#22343d">Ages 12–17</text>
-<path d="M 66.0 304.2 L 231.7 293.3 L 397.3 320.8 L 563.0 268.7 L 728.7 260.1 L 894.3 324.1 L 1060.0 285.9" fill="none" stroke="#1d32aa" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="66.0" cy="304.2" r="6" fill="#1d32aa"/>
-<circle cx="231.7" cy="293.3" r="6" fill="#1d32aa"/>
-<circle cx="397.3" cy="320.8" r="6" fill="#1d32aa"/>
-<circle cx="563.0" cy="268.7" r="6" fill="#1d32aa"/>
-<circle cx="728.7" cy="260.1" r="6" fill="#1d32aa"/>
-<circle cx="894.3" cy="324.1" r="6" fill="#1d32aa"/>
-<circle cx="1060.0" cy="285.9" r="6" fill="#1d32aa"/>
+<path d="M 66.0 214.5 L 231.7 208.0 L 397.3 224.5 L 563.0 193.2 L 728.7 188.1 L 894.3 226.5 L 1060.0 203.5" fill="none" stroke="#1d32aa" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="66.0" cy="214.5" r="6" fill="#1d32aa"/>
+<circle cx="231.7" cy="208.0" r="6" fill="#1d32aa"/>
+<circle cx="397.3" cy="224.5" r="6" fill="#1d32aa"/>
+<circle cx="563.0" cy="193.2" r="6" fill="#1d32aa"/>
+<circle cx="728.7" cy="188.1" r="6" fill="#1d32aa"/>
+<circle cx="894.3" cy="226.5" r="6" fill="#1d32aa"/>
+<circle cx="1060.0" cy="203.5" r="6" fill="#1d32aa"/>
 <circle cx="513" cy="34" r="7" fill="#e36a37"/>
 <text x="530" y="40" font-family="Arial, sans-serif" font-size="20" fill="#22343d">Ages 3–5</text>
-<path d="M 66.0 259.8 L 231.7 272.7 L 397.3 264.1 L 563.0 198.6 L 728.7 208.8 L 894.3 180.1 L 1060.0 191.9" fill="none" stroke="#e36a37" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="66.0" cy="259.8" r="6" fill="#e36a37"/>
-<circle cx="231.7" cy="272.7" r="6" fill="#e36a37"/>
-<circle cx="397.3" cy="264.1" r="6" fill="#e36a37"/>
-<circle cx="563.0" cy="198.6" r="6" fill="#e36a37"/>
-<circle cx="728.7" cy="208.8" r="6" fill="#e36a37"/>
-<circle cx="894.3" cy="180.1" r="6" fill="#e36a37"/>
-<circle cx="1060.0" cy="191.9" r="6" fill="#e36a37"/>
+<path d="M 66.0 187.9 L 231.7 195.6 L 397.3 190.5 L 563.0 151.2 L 728.7 157.3 L 894.3 140.1 L 1060.0 147.1" fill="none" stroke="#e36a37" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="66.0" cy="187.9" r="6" fill="#e36a37"/>
+<circle cx="231.7" cy="195.6" r="6" fill="#e36a37"/>
+<circle cx="397.3" cy="190.5" r="6" fill="#e36a37"/>
+<circle cx="563.0" cy="151.2" r="6" fill="#e36a37"/>
+<circle cx="728.7" cy="157.3" r="6" fill="#e36a37"/>
+<circle cx="894.3" cy="140.1" r="6" fill="#e36a37"/>
+<circle cx="1060.0" cy="147.1" r="6" fill="#e36a37"/>
 <circle cx="733" cy="34" r="7" fill="#6b1585"/>
 <text x="750" y="40" font-family="Arial, sans-serif" font-size="20" fill="#22343d">Ages 6–11</text>
-<path d="M 66.0 242.1 L 231.7 263.4 L 397.3 233.4 L 563.0 156.5 L 728.7 205.1 L 894.3 196.5 L 1060.0 265.5" fill="none" stroke="#6b1585" stroke-width="4" stroke-linejoin="round"/>
-<circle cx="66.0" cy="242.1" r="6" fill="#6b1585"/>
-<circle cx="231.7" cy="263.4" r="6" fill="#6b1585"/>
-<circle cx="397.3" cy="233.4" r="6" fill="#6b1585"/>
-<circle cx="563.0" cy="156.5" r="6" fill="#6b1585"/>
-<circle cx="728.7" cy="205.1" r="6" fill="#6b1585"/>
-<circle cx="894.3" cy="196.5" r="6" fill="#6b1585"/>
-<circle cx="1060.0" cy="265.5" r="6" fill="#6b1585"/>
+<path d="M 66.0 177.3 L 231.7 190.0 L 397.3 172.0 L 563.0 125.9 L 728.7 155.1 L 894.3 149.9 L 1060.0 191.3" fill="none" stroke="#6b1585" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="66.0" cy="177.3" r="6" fill="#6b1585"/>
+<circle cx="231.7" cy="190.0" r="6" fill="#6b1585"/>
+<circle cx="397.3" cy="172.0" r="6" fill="#6b1585"/>
+<circle cx="563.0" cy="125.9" r="6" fill="#6b1585"/>
+<circle cx="728.7" cy="155.1" r="6" fill="#6b1585"/>
+<circle cx="894.3" cy="149.9" r="6" fill="#6b1585"/>
+<circle cx="1060.0" cy="191.3" r="6" fill="#6b1585"/>
 </svg>
